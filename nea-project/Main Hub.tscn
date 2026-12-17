@@ -1,0 +1,136 @@
+[gd_scene format=3 uid="uid://bi88pj0bqowju"]
+
+[ext_resource type="Texture2D" uid="uid://ck8qajrta04uo" path="res://skins/Temporary background.png" id="1_ysb5k"]
+[ext_resource type="Texture2D" uid="uid://cw7vgu1hog57r" path="res://skins/Inventory.png" id="2_pdcrt"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_oijck"]
+texture = ExtResource("1_ysb5k")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_76uwe"]
+texture = ExtResource("2_pdcrt")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wuun6"]
+bg_color = Color(0.26983893, 0.31749117, 0.6, 1)
+
+[node name="MainHub" type="Control" unique_id=555892325]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Games View" type="Panel" parent="." unique_id=525023589]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_oijck")
+
+[node name="Inventory back" type="Panel" parent="." unique_id=1134515825]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -500.0
+offset_top = 2.0
+offset_right = -500.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_76uwe")
+
+[node name="Inventory" type="Button" parent="." unique_id=1769020988]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 96.0
+offset_top = -96.0
+offset_right = 192.0
+grow_vertical = 0
+theme_override_styles/normal = SubResource("StyleBoxFlat_wuun6")
+
+[node name="Leader_Chat" type="Button" parent="." unique_id=1371089508]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 384.0
+offset_top = -96.0
+offset_right = 480.0
+grow_vertical = 0
+theme_override_styles/normal = SubResource("StyleBoxFlat_wuun6")
+
+[node name="Daily + town" type="Button" parent="." unique_id=402392986]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 288.0
+offset_top = -96.0
+offset_right = 384.0
+grow_vertical = 0
+theme_override_styles/normal = SubResource("StyleBoxFlat_wuun6")
+
+[node name="Games" type="Button" parent="." unique_id=1232159187]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 192.0
+offset_top = -96.0
+offset_right = 288.0
+grow_vertical = 0
+theme_override_styles/normal = SubResource("StyleBoxFlat_wuun6")
+
+[node name="Shop" type="Button" parent="." unique_id=963558558]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -96.0
+offset_right = 96.0
+grow_vertical = 0
+theme_override_styles/normal = SubResource("StyleBoxFlat_wuun6")
+
+[node name="Chat back" type="Panel" parent="." unique_id=273122599]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -500.0
+offset_top = 2.0
+offset_right = -500.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_76uwe")
+
+[node name="Town back" type="Panel" parent="." unique_id=1354239700]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -500.0
+offset_top = 2.0
+offset_right = -500.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_76uwe")
+
+[node name="shop back" type="Panel" parent="." unique_id=50463981]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -500.0
+offset_top = 2.0
+offset_right = -500.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_76uwe")
